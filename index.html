@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Bài giảng xác suất và thống kê toán học</title>
+  <meta name="description" content="Bài giảng xác suất và thống kê toán học" />
+  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Bài giảng xác suất và thống kê toán học" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Bài giảng xác suất và thống kê toán học" />
+  
+  
+  
+
+<meta name="author" content="PGS.TS. Lê Văn Dũng" />
+
+
+<meta name="date" content="2025-12-30" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+
+<link rel="next" href="ltxs.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="http://rstat.io.vn">Trang chủ</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>About</a></li>
+<li class="chapter" data-level="1" data-path="ltxs.html"><a href="ltxs.html"><i class="fa fa-check"></i><b>1</b> Lý thuyết xác suất</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="ltxs.html"><a href="ltxs.html#kgmbc"><i class="fa fa-check"></i><b>1.1</b> Không gian mẫu và biến cố</a></li>
+<li class="chapter" data-level="1.2" data-path="ltxs.html"><a href="ltxs.html#xsbc"><i class="fa fa-check"></i><b>1.2</b> Xác suất của biến cố</a></li>
+<li class="chapter" data-level="1.3" data-path="ltxs.html"><a href="ltxs.html#xscdk"><i class="fa fa-check"></i><b>1.3</b> Xác suất có điều kiện</a></li>
+<li class="chapter" data-level="1.4" data-path="ltxs.html"><a href="ltxs.html#ctnxs"><i class="fa fa-check"></i><b>1.4</b> Công thức nhân xác suất</a></li>
+<li class="chapter" data-level="1.5" data-path="ltxs.html"><a href="ltxs.html#bi%E1%BA%BFn-c%E1%BB%91-%C4%91%E1%BB%99c-l%E1%BA%ADp"><i class="fa fa-check"></i><b>1.5</b> Biến cố độc lập</a></li>
+<li class="chapter" data-level="1.6" data-path="ltxs.html"><a href="ltxs.html#ctxstp"><i class="fa fa-check"></i><b>1.6</b> Công thức xác suất toàn phần và công thức Bayes</a></li>
+<li class="chapter" data-level="1.7" data-path="ltxs.html"><a href="ltxs.html#ctbnoulli"><i class="fa fa-check"></i><b>1.7</b> Công thức Bernoulli</a></li>
+<li class="chapter" data-level="1.8" data-path="ltxs.html"><a href="ltxs.html#btch1"><i class="fa fa-check"></i><b>1.8</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="bnn.html"><a href="bnn.html"><i class="fa fa-check"></i><b>2</b> Biến ngẫu nhiên</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="bnn.html"><a href="bnn.html#dnbnn"><i class="fa fa-check"></i><b>2.1</b> Định nghĩa</a></li>
+<li class="chapter" data-level="2.2" data-path="bnn.html"><a href="bnn.html#hlbnn"><i class="fa fa-check"></i><b>2.2</b> Hai loại biến ngẫu nhiên</a>
+<ul>
+<li class="chapter" data-level="2.2.1" data-path="bnn.html"><a href="bnn.html#bnnrr"><i class="fa fa-check"></i><b>2.2.1</b> Biến ngẫu nhiên rời rạc</a></li>
+<li class="chapter" data-level="2.2.2" data-path="bnn.html"><a href="bnn.html#bnnlt"><i class="fa fa-check"></i><b>2.2.2</b> Biến ngẫu nhiên liên tục</a></li>
+</ul></li>
+<li class="chapter" data-level="2.3" data-path="bnn.html"><a href="bnn.html#hppxs"><i class="fa fa-check"></i><b>2.3</b> Hàm phân phối xác suất</a></li>
+<li class="chapter" data-level="2.4" data-path="bnn.html"><a href="bnn.html#csdt"><i class="fa fa-check"></i><b>2.4</b> Các số đặc trưng</a>
+<ul>
+<li class="chapter" data-level="2.4.1" data-path="bnn.html"><a href="bnn.html#k%C3%AC-v%E1%BB%8Dng-gi%C3%A1-tr%E1%BB%8B-trung-b%C3%ACnh"><i class="fa fa-check"></i><b>2.4.1</b> Kì vọng (Giá trị trung bình)</a></li>
+<li class="chapter" data-level="2.4.2" data-path="bnn.html"><a href="bnn.html#ph%C6%B0%C6%A1ng-sai-v%C3%A0-%C4%91%E1%BB%99-l%E1%BB%87ch-chu%E1%BA%A9n"><i class="fa fa-check"></i><b>2.4.2</b> Phương sai và độ lệch chuẩn</a></li>
+<li class="chapter" data-level="2.4.3" data-path="bnn.html"><a href="bnn.html#trung-v%E1%BB%8B"><i class="fa fa-check"></i><b>2.4.3</b> Trung vị</a></li>
+</ul></li>
+<li class="chapter" data-level="2.5" data-path="bnn.html"><a href="bnn.html#bnndl"><i class="fa fa-check"></i><b>2.5</b> Biến ngẫu nhiên độc lập</a></li>
+<li class="chapter" data-level="2.6" data-path="bnn.html"><a href="bnn.html#msppxs"><i class="fa fa-check"></i><b>2.6</b> Một số phân phối xác suất quan trọng</a>
+<ul>
+<li class="chapter" data-level="2.6.1" data-path="bnn.html"><a href="bnn.html#ph%C3%A2n-ph%E1%BB%91i-bernoulli"><i class="fa fa-check"></i><b>2.6.1</b> Phân phối Bernoulli</a></li>
+<li class="chapter" data-level="2.6.2" data-path="bnn.html"><a href="bnn.html#ph%C3%A2n-ph%E1%BB%91i-nh%E1%BB%8B-th%E1%BB%A9c"><i class="fa fa-check"></i><b>2.6.2</b> Phân phối nhị thức</a></li>
+<li class="chapter" data-level="2.6.3" data-path="bnn.html"><a href="bnn.html#ph%C3%A2n-ph%E1%BB%91i-poisson"><i class="fa fa-check"></i><b>2.6.3</b> Phân phối Poisson</a></li>
+<li class="chapter" data-level="2.6.4" data-path="bnn.html"><a href="bnn.html#ph%C3%A2n-ph%E1%BB%91i-chu%E1%BA%A9n"><i class="fa fa-check"></i><b>2.6.4</b> Phân phối chuẩn</a></li>
+</ul></li>
+<li class="chapter" data-level="2.7" data-path="bnn.html"><a href="bnn.html#c%C3%A1c-%C4%91%E1%BB%8Bnh-l%C3%AD-gi%E1%BB%9Bi-h%E1%BA%A1n"><i class="fa fa-check"></i><b>2.7</b> Các định lí giới hạn</a></li>
+<li class="chapter" data-level="2.8" data-path="bnn.html"><a href="bnn.html#btch2"><i class="fa fa-check"></i><b>2.8</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="vtnn.html"><a href="vtnn.html"><i class="fa fa-check"></i><b>3</b> Vectơ ngẫu nhiên</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="vtnn.html"><a href="vtnn.html#dnvtnn"><i class="fa fa-check"></i><b>3.1</b> Định nghĩa</a></li>
+<li class="chapter" data-level="3.2" data-path="vtnn.html"><a href="vtnn.html#vtnnrr"><i class="fa fa-check"></i><b>3.2</b> Vectơ ngẫu nhiên rời rạc</a></li>
+<li class="chapter" data-level="3.3" data-path="vtnn.html"><a href="vtnn.html#vtnnlt"><i class="fa fa-check"></i><b>3.3</b> Vectơ ngẫu nhiên liên tục</a></li>
+<li class="chapter" data-level="3.4" data-path="vtnn.html"><a href="vtnn.html#hpshstq"><i class="fa fa-check"></i><b>3.4</b> Hiệp phương sai và hệ số tương quan</a></li>
+<li class="chapter" data-level="3.5" data-path="vtnn.html"><a href="vtnn.html#btch3"><i class="fa fa-check"></i><b>3.5</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="tkmt.html"><a href="tkmt.html"><i class="fa fa-check"></i><b>4</b> Thống kê mô tả</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="tkmt.html"><a href="tkmt.html#ttvm"><i class="fa fa-check"></i><b>4.1</b> Tổng thể và mẫu</a></li>
+<li class="chapter" data-level="4.2" data-path="tkmt.html"><a href="tkmt.html#ppcm"><i class="fa fa-check"></i><b>4.2</b> Phương pháp chọn mẫu ngẫu nhiên đơn giản</a>
+<ul>
+<li class="chapter" data-level="4.2.1" data-path="tkmt.html"><a href="tkmt.html#t%E1%BB%95ng-th%E1%BB%83-c%C3%B3-k%C3%ADch-th%C6%B0%E1%BB%9Bc-h%E1%BB%AFu-h%E1%BA%A1n"><i class="fa fa-check"></i><b>4.2.1</b> Tổng thể có kích thước hữu hạn</a></li>
+<li class="chapter" data-level="4.2.2" data-path="tkmt.html"><a href="tkmt.html#t%E1%BB%95ng-th%E1%BB%83-c%C3%B3-k%C3%ADch-th%C6%B0%E1%BB%9Bc-v%C3%B4-h%E1%BA%A1n"><i class="fa fa-check"></i><b>4.2.2</b> Tổng thể có kích thước vô hạn</a></li>
+</ul></li>
+<li class="chapter" data-level="4.3" data-path="tkmt.html"><a href="tkmt.html#bts"><i class="fa fa-check"></i><b>4.3</b> Bảng tần số</a>
+<ul>
+<li class="chapter" data-level="4.3.1" data-path="tkmt.html"><a href="tkmt.html#m%E1%BA%ABu-kh%C3%B4ng-gh%C3%A9p-l%E1%BB%9Bp"><i class="fa fa-check"></i><b>4.3.1</b> Mẫu không ghép lớp</a></li>
+<li class="chapter" data-level="4.3.2" data-path="tkmt.html"><a href="tkmt.html#m%E1%BA%ABu-gh%C3%A9p-l%E1%BB%9Bp"><i class="fa fa-check"></i><b>4.3.2</b> Mẫu ghép lớp</a></li>
+</ul></li>
+<li class="chapter" data-level="4.4" data-path="tkmt.html"><a href="tkmt.html#csttmsl"><i class="fa fa-check"></i><b>4.4</b> Các số đặc trưng của mẫu</a></li>
+<li class="chapter" data-level="4.5" data-path="tkmt.html"><a href="tkmt.html#bieudo"><i class="fa fa-check"></i><b>4.5</b> Biểu đồ</a>
+<ul>
+<li class="chapter" data-level="4.5.1" data-path="tkmt.html"><a href="tkmt.html#bi%E1%BB%83u-%C4%91%E1%BB%93-c%E1%BB%99t-barplot"><i class="fa fa-check"></i><b>4.5.1</b> Biểu đồ cột (barplot)</a></li>
+<li class="chapter" data-level="4.5.2" data-path="tkmt.html"><a href="tkmt.html#bi%E1%BB%83u-%C4%91%E1%BB%93-h%C3%ACnh-tr%C3%B2n-pie-chart"><i class="fa fa-check"></i><b>4.5.2</b> Biểu đồ hình tròn (pie chart)</a></li>
+<li class="chapter" data-level="4.5.3" data-path="tkmt.html"><a href="tkmt.html#t%E1%BB%95-ch%E1%BB%A9c-%C4%91%E1%BB%93-histogram"><i class="fa fa-check"></i><b>4.5.3</b> Tổ chức đồ (histogram)</a></li>
+<li class="chapter" data-level="4.5.4" data-path="tkmt.html"><a href="tkmt.html#bi%E1%BB%83u-%C4%91%E1%BB%93-h%E1%BB%99p-boxplot"><i class="fa fa-check"></i><b>4.5.4</b> Biểu đồ hộp (boxplot)</a></li>
+<li class="chapter" data-level="4.5.5" data-path="tkmt.html"><a href="tkmt.html#bi%E1%BB%83u-%C4%91%E1%BB%93-x%C3%A1c-su%E1%BA%A5t-chu%E1%BA%A9n-normal-probability-plot"><i class="fa fa-check"></i><b>4.5.5</b> Biểu đồ xác suất chuẩn (normal probability plot)</a></li>
+<li class="chapter" data-level="4.5.6" data-path="tkmt.html"><a href="tkmt.html#bi%E1%BB%83u-%C4%91%E1%BB%93-khu%E1%BA%BFch-t%C3%A1n-scartter-plot"><i class="fa fa-check"></i><b>4.5.6</b> Biểu đồ khuếch tán (scartter plot)</a></li>
+</ul></li>
+<li class="chapter" data-level="4.6" data-path="tkmt.html"><a href="tkmt.html#b%C3%A0i-t%E1%BA%ADp"><i class="fa fa-check"></i><b>4.6</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="ults.html"><a href="ults.html"><i class="fa fa-check"></i><b>5</b> Ước lượng tham số</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="ults.html"><a href="ults.html#uld"><i class="fa fa-check"></i><b>5.1</b> Ước lượng điểm</a>
+<ul>
+<li class="chapter" data-level="5.1.1" data-path="ults.html"><a href="ults.html#ph%C6%B0%C6%A1ng-ph%C3%A1p-%C6%B0%E1%BB%9Bc-l%C6%B0%E1%BB%A3ng-h%E1%BB%A3p-l%C3%AD-c%E1%BB%B1c-%C4%91%E1%BA%A1i"><i class="fa fa-check"></i><b>5.1.1</b> Phương pháp ước lượng hợp lí cực đại</a></li>
+<li class="chapter" data-level="5.1.2" data-path="ults.html"><a href="ults.html#ph%C6%B0%C6%A1ng-ph%C3%A1p-m%C3%B4-men"><i class="fa fa-check"></i><b>5.1.2</b> Phương pháp mô men</a></li>
+</ul></li>
+<li class="chapter" data-level="5.2" data-path="ults.html"><a href="ults.html#ulkkv"><i class="fa fa-check"></i><b>5.2</b> Ước lượng khoảng kì vọng của phân phối chuẩn</a>
+<ul>
+<li class="chapter" data-level="5.2.1" data-path="ults.html"><a href="ults.html#%C4%91%C3%A3-bi%E1%BA%BFt-ph%C6%B0%C6%A1ng-sai"><i class="fa fa-check"></i><b>5.2.1</b> Đã biết phương sai</a></li>
+<li class="chapter" data-level="5.2.2" data-path="ults.html"><a href="ults.html#ch%C6%B0a-bi%E1%BA%BFt-ph%C6%B0%C6%A1ng-sai"><i class="fa fa-check"></i><b>5.2.2</b> Chưa biết phương sai</a></li>
+</ul></li>
+<li class="chapter" data-level="5.3" data-path="ults.html"><a href="ults.html#%C6%B0%E1%BB%9Bc-l%C6%B0%E1%BB%A3ng-kho%E1%BA%A3ng-t%E1%BB%89-l%E1%BB%87-ulktl"><i class="fa fa-check"></i><b>5.3</b> Ước lượng khoảng tỉ lệ {ulktl#}</a></li>
+<li class="chapter" data-level="5.4" data-path="ults.html"><a href="ults.html#btch5"><i class="fa fa-check"></i><b>5.4</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="kdgt.html"><a href="kdgt.html"><i class="fa fa-check"></i><b>6</b> Kiểm định giả thuyết</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="kdgt.html"><a href="kdgt.html#kdtb"><i class="fa fa-check"></i><b>6.1</b> Kiểm định giả thuyết về giá trị trung bình</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="kdgt.html"><a href="kdgt.html#%C4%91%C3%A3-bi%E1%BA%BFt-ph%C6%B0%C6%A1ng-sai-1"><i class="fa fa-check"></i><b>6.1.1</b> Đã biết phương sai</a></li>
+<li class="chapter" data-level="6.1.2" data-path="kdgt.html"><a href="kdgt.html#ch%C6%B0a-bi%E1%BA%BFt-ph%C6%B0%C6%A1ng-sai-1"><i class="fa fa-check"></i><b>6.1.2</b> Chưa biết phương sai</a></li>
+</ul></li>
+<li class="chapter" data-level="6.2" data-path="kdgt.html"><a href="kdgt.html#kdtl"><i class="fa fa-check"></i><b>6.2</b> Kiểm định giả thuyết về tỉ lệ</a></li>
+<li class="chapter" data-level="6.3" data-path="kdgt.html"><a href="kdgt.html#ss2tb"><i class="fa fa-check"></i><b>6.3</b> So sánh hai kì vọng của hai phân phối chuẩn</a>
+<ul>
+<li class="chapter" data-level="6.3.1" data-path="kdgt.html"><a href="kdgt.html#hai-m%E1%BA%ABu-%C4%91%E1%BB%99c-l%E1%BA%ADp"><i class="fa fa-check"></i><b>6.3.1</b> Hai mẫu độc lập</a></li>
+<li class="chapter" data-level="6.3.2" data-path="kdgt.html"><a href="kdgt.html#hai-m%E1%BA%ABu-ph%E1%BB%A5-thu%E1%BB%99c-so-s%C3%A1nh-c%E1%BA%B7p"><i class="fa fa-check"></i><b>6.3.2</b> Hai mẫu phụ thuộc (So sánh cặp)</a></li>
+</ul></li>
+<li class="chapter" data-level="6.4" data-path="kdgt.html"><a href="kdgt.html#sstl"><i class="fa fa-check"></i><b>6.4</b> So sánh hai tỉ lệ</a>
+<ul>
+<li class="chapter" data-level="6.4.1" data-path="kdgt.html"><a href="kdgt.html#so-s%C3%A1nh-t%E1%BB%89-l%E1%BB%87-c%E1%BB%A7a-2-nh%C3%B3m-%C4%91%E1%BB%99c-l%E1%BA%ADp"><i class="fa fa-check"></i><b>6.4.1</b> So sánh tỉ lệ của 2 nhóm độc lập</a></li>
+</ul></li>
+<li class="chapter" data-level="6.5" data-path="kdgt.html"><a href="kdgt.html#kdppc"><i class="fa fa-check"></i><b>6.5</b> Kiểm định phân phối chuẩn</a></li>
+<li class="chapter" data-level="6.6" data-path="kdgt.html"><a href="kdgt.html#btch6"><i class="fa fa-check"></i><b>6.6</b> Bài tập</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+<li class="divider"></li>
+<li><a href="https://scv.udn.vn/lvdung_sp" target="blank">PGS.TS. Lê Văn Dũng</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Bài giảng xác suất và thống kê toán học</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="header">
+<h1 class="title">Bài giảng xác suất và thống kê toán học</h1>
+<p class="author"><em>PGS.TS. Lê Văn Dũng</em></p>
+<p class="date"><em>2025-12-30</em></p>
+</div>
+<div id="about" class="section level1 unnumbered hasAnchor">
+<h1>About<a href="index.html#about" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Đây là bài giảng xác suất và thống kê toán học do PGS.TS. Lê Văn Dũng biên soạn.</p>
+<ul>
+<li><p>Nội dung thi giữa kì: Chương 1 +Chương 2 (2.1 - &gt; 2.6)</p></li>
+<li><p>Nội dung thi cuối kì: Chương 2,3,5,6</p></li>
+</ul>
+
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+
+<a href="ltxs.html" class="navigation navigation-next navigation-unique" aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": null,
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.pdf", "_main.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>
